@@ -25,12 +25,6 @@ flow-board-enterprise/
 ---
 
 ## 🚀 Getting Started
-
-### Prerequisites
-
-* Node.js (v18+)
-* PostgreSQL instance running locally or hosted
-
 ### 1. Backend Setup (`flow-board-server`)
 
 ```bash
