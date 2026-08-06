@@ -1,4 +1,4 @@
-# flow-board-enterprise
+# FlowBoard-Enterprise
 
 An enterprise-level flow management platform built with a decoupled architecture, featuring a backend API server and a frontend client.
 
